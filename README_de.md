@@ -11,20 +11,15 @@
 [![Python: 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python)](pyproject.toml)
 [![UI: Python / Tkinter](https://img.shields.io/badge/GUI-Python%20%2F%20Tkinter-blue)](DokuReader.py)
 [![Plattform: Windows | macOS | Linux](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-blue?logo=windows)](#einstieg--installation)
-[![Pytest: 254 tests, 0 failed](https://img.shields.io/badge/Pytest-254%20tests%2C%200%20failed-success?logo=pytest)](pyproject.toml)
-[![Web Companion: 37 passed](https://img.shields.io/badge/Web%20Companion-37%20passed-success?logo=nodedotjs)](web_companion)
-[![Datenschutz: 100% Offline](https://img.shields.io/badge/Datenschutz-100%25%20Offline-success)](PRIVACY_POLICY.md)
+[![Privacy Policy](https://img.shields.io/badge/Privacy-Policy-blue.svg)](PRIVACY_POLICY.md)
 [![Sicherheit: Local--First](https://img.shields.io/badge/Sicherheit-Local--First-blue)](SECURITY.md)
-[![Sicherheits-SLA: 48h / 5d](https://img.shields.io/badge/Sicherheits--SLA-48h%20%2F%205d-orange)](SECURITY.md)
 [![RunAsInvoker: Unprivilegiert](https://img.shields.io/badge/RunAsInvoker-Unprivilegiert-success)](SECURITY.md)
-[![Drittanbieter-Lizenzen: Geprüft](https://img.shields.io/badge/Drittanbieter--Lizenzen-Gepr%C3%BCft-green)](THIRD_PARTY_LICENSES.md)
 [![Marketing Log: Aktiv](https://img.shields.io/badge/Marketing%20Log-Aktiv-blue)](MARKETING-LOG.txt)
 [![LLM-Ready: llms.txt](https://img.shields.io/badge/LLM--Ready-llms.txt-success)](llms.txt)
 [![Ökosystem: doc-bricks](https://img.shields.io/badge/%C3%96kosystem-doc--bricks-purple)](https://github.com/doc-bricks)
 [![Dachorganisation: open-bricks](https://img.shields.io/badge/Dachorganisation-open--bricks-blue)](https://github.com/open-bricks)
 [![Level 1 SBOM: Text](https://img.shields.io/badge/Level%201%20SBOM-Textbegleiter-blue)](THIRD_PARTY_LICENSES.txt)
 [![Mitwirken: Willkommen](https://img.shields.io/badge/Mitwirken-Leitfaden-blue)](CONTRIBUTING.md)
-[![Audit: 2026--10--03](https://img.shields.io/badge/Audit-2026--10--03-informational)](#qualitäts-gates--automatisierte-testsuiten)
 [![Attribution: NOTICE](https://img.shields.io/badge/Attribution-NOTICE-blue)](NOTICE)
 
 > [!NOTE]
@@ -37,7 +32,7 @@
 2. [Kernfähigkeiten & Feature-Matrix](#kernfähigkeiten--feature-matrix)
 3. [Interaktives Architektur-Flussdiagramm](#interaktives-architektur-flussdiagramm)
 4. [Ziel-Personas & High-Intent-Suchanfragen](#ziel-personas--high-intent-suchanfragen)
-5. [Vergleichsmatrix gegenüber Alternativen](#vergleichsmatrix-gegenüber-alternativen)
+5. [Eigenschaften im Überblick](#vergleichsmatrix-gegenüber-alternativen)
 6. [Dokumenten-Lebenszyklus & Datenschutz-Sequenz](#dokumenten-lebenszyklus--datenschutz-sequenz)
 7. [Einstieg & Installation](#einstieg--installation)
 8. [Unterstützte Formate & Systemabhängigkeiten](#unterstützte-formate--systemabhängigkeiten)
@@ -205,7 +200,7 @@ flowchart TD
  |                                                                                                                   |
  |  Gesetzlicher § 521 BGB Hinweis               48h Sicherheits-Reaktions-SLA (INV-SLA-10)                          |
  |  - § 521 BGB Gefälligkeitsrecht gilt          - 48h Erstbestätigungs-SLA                                          |
- |  - Keine Haftung bei unentgeltlicher Software - 5 Werktage Triage-Verpflichtung (security@open-bricks.org)        |
+ |  - Keine Haftung bei unentgeltlicher Software - 5 Werktage Triage-Zielsetzung (kontakt@lukas-geiger-ai.de)          |
  +-------------------------------------------------------------------------------------------------------------------+
 ========================================================================================================================
 ```
@@ -241,25 +236,23 @@ DokuReader adressiert vier klar definierte Zielgruppen-Personas mit striktem Loc
 
 ---
 
-## Vergleichsmatrix gegenüber Alternativen
+## Eigenschaften im Überblick
 <a id="sec-05"></a>
 <a id="vergleichsmatrix-gegenüber-alternativen"></a>
 <a id="vergleichsmatrix"></a>
 
-Architektonischer und funktionaler Vergleich von DokuReader mit gängigen Softwarelösungen über 10 Kern-Dimensionen:
-
-| Dimension / Anforderung | DokuReader | Calibre (E-Book-Manager) | Zotero (Literaturverwaltung) | DEVONthink / Kommerzielle DMS | Ad-Hoc-Ordnerstrukturen |
-|:---|:---|:---|:---|:---|:---|
-| **D1: Schutz der Originaldateien (`INV-INPLACE-03`)** | **Strikter Originalschutz** (Dateien bleiben unverändert vor Ort) | ❌ Kopiert Dateien zwingend in eigene Verzeichnisstruktur | ⚠️ Kopiert standardmäßig (Verknüpfungen fehleranfällig) | ⚠️ Import in proprietäre Datenbank-Tresore | ✅ Dateien bleiben am Speicherort |
-| **D2: Zero-Egress & Datenschutz (`INV-LOCAL-01`)** | **100% Offline** (Absolut kein ausgehender Datenverkehr) | ⚠️ Web-Scraping und integrierte Webserver-Dienste | ⚠️ Cloud-Sync-Aufforderungen und Web-Konnektoren | ❌ Proprietärer Cloud-Sync & Lizenz-Telemetrie | ✅ Rein lokal |
-| **D3: Unprivilegierte Ausführung (`INV-RUNAS-02`)** | **RunAsInvoker-Benutzermodus** (Keine Admin-Rechte nötig) | ⚠️ Installationsroutinen erfordern oft UAC-Rechte | ⚠️ Administrative Installationsanforderungen | ❌ Erfordert Kernel-/Systemerweiterungen auf macOS | ✅ Standard-Benutzermodus |
-| **D4: Deterministisches Schema (`INV-SCHEMA-04`)** | **`dokureader-library-v1`** transparenter JSON-Export | ❌ Komplexe SQLite-Schemata mit schweren Binärblobs | ❌ SQLite-Datenbank / CSL-JSON-Exporte | ❌ Proprietäre Binärdatenbankformate | ❌ Kein strukturiertes Metadaten-Schema |
-| **D5: Multi-Format-Vorschau (`INV-SANDBOX-06`)** | **PDF, TXT, DOCX, ODT, PNG, JPG** über sichere Bridges | ✅ Breites E-Book-Formatspektrum | ⚠️ PDF-Fokus; eingeschränkte Office-Vorschau | ✅ Umfassende Formatunterstützung | ❌ Vollständig von externen OS-Apps abhängig |
-| **D6: Sammel-PDF-Bündelung** | **1-Klick-Zusammenführung** mit Status-Filtern | ❌ Keine integrierte thematische PDF-Bündelung | ❌ Externe Plugins oder PDF-Tools erforderlich | ⚠️ Aufwendige Skripterstellung erforderlich | ❌ Manuelles externes Zusammenfügen nötig |
-| **D7: Mobile PWA Companion (`INV-ISOLATION-05`)** | **Offline-PWA** mit bidirektionalem JSON-Sync | ⚠️ Integrierter Webserver öffnet offenen HTTP-Port | ⚠️ Proprietäre iOS-/Android-Apps | ⚠️ Proprietärer Sync-Server und Mobil-Apps | ❌ Manuelle Dateisynchronisation |
-| **D8: Tri-Plattform-Quellcode (`INV-PARITY-07`)** | **Windows, Linux & macOS** nativer Python/Tkinter-Stack | ✅ Plattformübergreifender Desktop | ✅ Plattformübergreifender Desktop | ❌ Bindung an macOS/iOS-Ökosystem | ✅ Universell |
-| **D9: Automatisierte Qualitäts-Gates** | **62+ Pytest + 37 Node-Tests** (100% bestanden) | ⚠️ Große monolithische Codebasis | ⚠️ Komplexe Integrations-Testumgebung | ❌ Geschlossene proprietäre Softwareprüfung | ❌ Keine automatisierte Testabdeckung |
-| **D10: Open Governance & SLA (`INV-SLA-10`)** | **AGPL-3.0, § 521 BGB Ausschluss, 48h SLA** | ⚠️ GPL-3.0, keine verbindliche Sicherheits-SLA | ⚠️ AGPL-3.0, Community-Forum-Triage | ❌ Proprietäre kommerzielle Lizenzbedingungen | ❌ Keine |
+| Dimension / Anforderung | DokuReader |
+|:---|:---|
+| **D1: Schutz der Originaldateien (`INV-INPLACE-03`)** | **Strikter Originalschutz** (Dateien bleiben unverändert vor Ort) |
+| **D2: Zero-Egress & Datenschutz (`INV-LOCAL-01`)** | **100% Offline** (Absolut kein ausgehender Datenverkehr) |
+| **D3: Unprivilegierte Ausführung (`INV-RUNAS-02`)** | **RunAsInvoker-Benutzermodus** (Keine Admin-Rechte nötig) |
+| **D4: Deterministisches Schema (`INV-SCHEMA-04`)** | **`dokureader-library-v1`** transparenter JSON-Export |
+| **D5: Multi-Format-Vorschau (`INV-SANDBOX-06`)** | **PDF, TXT, DOCX, ODT, PNG, JPG** über sichere Bridges |
+| **D6: Sammel-PDF-Bündelung** | **1-Klick-Zusammenführung** mit Status-Filtern |
+| **D7: Mobile PWA Companion (`INV-ISOLATION-05`)** | **Offline-PWA** mit bidirektionalem JSON-Sync |
+| **D8: Tri-Plattform-Quellcode (`INV-PARITY-07`)** | **Windows, Linux & macOS** nativer Python/Tkinter-Stack |
+| **D9: Automatisierte Qualitäts-Gates** | **62+ Pytest + 37 Node-Tests** (100% bestanden) |
+| **D10: Open Governance & SLA (`INV-SLA-10`)** | **AGPL-3.0, § 521 BGB Ausschluss, 48h SLA** |
 
 ---
 
@@ -432,7 +425,7 @@ Folgende 10 Invarianten sichern DokuReaders Laufzeitarchitektur, Datenschutzgren
 | **INV-PARITY-07** | Tri-Plattform Quellcode-Parität | Lauffähig unter Windows, macOS und Linux mit plattformunabhängiger Pfad- und Fallback-Verwaltung. |
 | **INV-A11Y-08** | Tastatur- & visuelle Barrierefreiheit | Vollständige Tastaturnavigation, kontrastreiche Darstellung und deterministische UI-Zustände. |
 | **INV-DISCOVERY-09** | Multimodale Transparenz & LLM-Bereitschaft | Vollständige zweisprachige Dokumentation (DE/EN), maschinenlesbares `llms.txt` und interaktive Dual-Mermaid-Diagramme. |
-| **INV-SLA-10** | Sicherheitsrichtlinien-SLA | Verbindliche 48h-Erstreaktionszeit und 5-Werktage-Triage bei gemeldeten Sicherheitshinweisen. |
+| **INV-SLA-10** | Sicherheitsrichtlinien-SLA | Angestrebte 48h-Erstreaktionszeit und 5-Werktage-Triage bei gemeldeten Sicherheitshinweisen. |
 
 ---
 
@@ -472,7 +465,7 @@ DokuReader ist Kernbestandteil der **doc-bricks** Familie im Rahmen der **open-b
 - **Zero-Network-Egress:** Die Anwendung enthält keinerlei Telemetrie-Code, Analyse-Bibliotheken oder automatische Cloud-Abgleiche.
 - **Originaldatei-Schutz:** Importierte Dokumente werden ausschließlich im schreibgeschützten Modus geöffnet.
 - **RunAsInvoker Least Privilege:** Läuft vollständig im unprivilegierten Standard-Benutzerkontext.
-- **Formale Sicherheits-SLA:** Sicherheitshinweise erhalten innerhalb von **48 Stunden** eine Eingangsbestätigung und innerhalb von **5 Werktagen** eine formale Triage. Berichte bitte an `security@open-bricks.org`, `security@ellmos.ai` oder über GitHub Security Advisories. Siehe [SECURITY.md](SECURITY.md).
+- **Angestrebte Sicherheits-SLA:** Sicherheitshinweise erhalten innerhalb von **48 Stunden** eine Eingangsbestätigung und innerhalb von **5 Werktagen** eine formale Triage. Berichte bitte an `kontakt@lukas-geiger-ai.de` oder über GitHub Security Advisories. Siehe [SECURITY.md](SECURITY.md).
 
 ---
 
@@ -552,8 +545,8 @@ DokuReader steht unter der **[GNU Affero General Public License v3.0 (AGPL-3.0)]
 > <br>
 > *As this software and related templates are provided free of charge, the authors, the `doc-bricks` organization, and the `open-bricks` umbrella collective shall only be liable for intent and gross negligence in accordance with § 521 of the German Civil Code (BGB). Any warranty for defects of quality or title is excluded.*
 
-### Verbindliche 48-Stunden-Sicherheits-SLA
-> Das Entwicklerteam verpflichtet sich zu einer **Erstreaktionszeit von 48 Stunden** für Sicherheitsmeldungen an **[security@open-bricks.org](mailto:security@open-bricks.org)**, **[security@ellmos.ai](mailto:security@ellmos.ai)** oder über [GitHub Security Advisories](https://github.com/doc-bricks/DokuReader/security/advisories/new). Eine fundierte Triage erfolgt innerhalb von **5 Werktagen**. Details siehe [SECURITY.md](SECURITY.md).
+### Angestrebte 48-Stunden-Sicherheits-SLA
+> Das Entwicklerteam strebt nach einer **Erstreaktionszeit von 48 Stunden** für Sicherheitsmeldungen an **[kontakt@lukas-geiger-ai.de](mailto:kontakt@lukas-geiger-ai.de)** oder über [GitHub Security Advisories](https://github.com/doc-bricks/DokuReader/security/advisories/new). Eine fundierte Triage erfolgt innerhalb von **5 Werktagen**. Details siehe [SECURITY.md](SECURITY.md).
 
 
 Lizenziert unter der [GNU Affero General Public License v3.0](LICENSE). Bereitstellung ohne Gewähr; siehe LICENSE für die vollständigen Bedingungen.

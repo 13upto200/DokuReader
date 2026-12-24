@@ -1,5 +1,9 @@
 # Sicherheitsrichtlinie / Security Policy
 
+> **Response times:** This is a small open-source project. All response times named in this repository are goals, not commitments.
+>
+> **Antwortzeiten:** Dies ist ein kleines Open-Source-Projekt. Alle in diesem Repository genannten Antwortzeiten sind Ziele, keine Zusagen.
+
 ## Deutsch
 
 ### Sicherheitsmodell & Invarianten
@@ -30,10 +34,7 @@ Wenn Sie eine Sicherheitslücke finden, melden Sie diese bitte verantwortungsvol
 
 1. **GitHub Private Vulnerability Reporting**: Navigieren Sie zu Security -> Advisories -> Report a vulnerability.
 2. **Direkte Sicherheits-E-Mails**:
-   - security@open-bricks.org
-   - security@ellmos.ai
-   - support@lukasgeiger.com
-   - lukas@open-bricks.org
+   - kontakt@lukas-geiger-ai.de
    Betreff: [SECURITY] DokuReader Vulnerability Report
 3. Beschreiben Sie Reproduktionsschritte, betroffene Plattformen/Versionen und mögliche Auswirkungen.
 4. Bitte veröffentlichen Sie keine technischen Details in öffentlichen GitHub-Issues, bis eine Behebung bereitsteht.
@@ -70,10 +71,7 @@ If you identify a potential security issue or vulnerability, please report it re
 
 1. **GitHub Private Vulnerability Reporting**: Go to Security -> Advisories -> Report a vulnerability.
 2. **Direct Security Emails**:
-   - security@open-bricks.org
-   - security@ellmos.ai
-   - support@lukasgeiger.com
-   - lukas@open-bricks.org
+   - kontakt@lukas-geiger-ai.de
    Subject: [SECURITY] DokuReader Vulnerability Report
 3. Provide reproduction steps, affected versions/environments, and impact assessment.
 4. Please do not open public issues with exploit details before a fix is released.

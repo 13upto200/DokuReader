@@ -143,7 +143,7 @@ Contributions must preserve all 10 architectural and runtime invariants:
 - `INV-PARITY-07` (Tri-Platform Support): Parity across Windows, macOS, and Linux host environments.
 - `INV-A11Y-08` (Accessibility): Full keyboard navigation and semantic roles across the UI.
 - `INV-DISCOVERY-09` (Transparency): Bilingual documentation parity (EN/DE) and machine-readable `llms.txt`.
-- `INV-SLA-10` (Security Response SLA): Binding 48-hour initial response and 5-day triage commitment.
+- `INV-SLA-10` (Security Response SLA): Targeted 48-hour initial response and 5-day triage goal.
 
 ### Plan D Setup & Version Freeze Discipline
 

@@ -25,7 +25,7 @@ LEVEL 1 SBOM INVARIANT VALIDATION CONFIRMATION (Stand 2026-10-03):
 - INV-PARITY-07 (Tri-Platform Source Support): PASS. Core source runs across Windows, macOS, and Linux with cross-platform path handling.
 - INV-A11Y-08 (Accessibility & Usability): PASS. Full keyboard accessibility, semantic names/roles/states, and readable color contrast.
 - INV-DISCOVERY-09 (Multimodal Transparency): PASS. Full bilingual documentation (EN/DE), machine-readable llms.txt, dual Mermaid diagrams.
-- INV-SLA-10 (48h Response & 5-Day Triage SLA): PASS. Binding vulnerability response SLA under SECURITY.md with dedicated security contact channels.
+- INV-SLA-10 (48h Response & 5-Day Triage SLA): PASS. Targeted vulnerability response SLA under SECURITY.md with dedicated security contact channels.
 
 RUNTIME LICENSE POSITION (COPYLEFT AND PERMISSIVE COMPONENTS):
 - The DokuReader project itself is licensed under AGPL-3.0.
@@ -139,4 +139,4 @@ None of these external tools are bundled in the repository or required for core 
 STATUTORY DISCLAIMER & SECURITY SLA:
 --------------------------------------------------------------------------------
 - Statutory Disclaimer: § 521 BGB Gefälligkeitsrecht applies to unpaid open-source distribution.
-- Security Response SLA: 48-hour initial response, 5-day triage commitment (security@open-bricks.org).
+- Security Response SLA: 48-hour initial response, 5-day triage goal (kontakt@lukas-geiger-ai.de).
