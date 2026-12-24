@@ -80,7 +80,7 @@ All 10 architectural and runtime invariants are verified continuously across loc
 | `INV-PARITY-07` | Tri-Platform Source Support | Core source runs across Windows, macOS, and Linux with cross-platform path handling | `.github/workflows/ci.yml` |
 | `INV-A11Y-08` | Accessibility & Usability | Full keyboard accessibility, semantic names/roles/states, and readable color contrast | `tests/test_accessibility_contract.py` |
 | `INV-DISCOVERY-09` | Multimodal Transparency | Full bilingual documentation (EN/DE), machine-readable `llms.txt`, dual Mermaid diagrams | `tests/test_metadata.py`, `llms.txt` |
-| `INV-SLA-10` | Vulnerability Response SLA | Binding 48-hour response SLA and 5-business-day triage commitment for security advisories | `tests/test_metadata.py`, `SECURITY.md` |
+| `INV-SLA-10` | Vulnerability Response SLA | Targeted 48-hour response SLA and 5-business-day triage goal for security advisories | `tests/test_metadata.py`, `SECURITY.md` |
 
 ### Unprivileged Execution & Compliance Statement
 All build commands (`build_exe.bat`), test suites (`pytest`, `node --test`), and runtime execution (`python DokuReader.py`) operate purely in unprivileged user space under `RunAsInvoker` principles. Verification gates:

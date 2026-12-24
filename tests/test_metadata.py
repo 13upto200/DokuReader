@@ -47,16 +47,7 @@ def test_readme_badges_and_links_parity() -> None:
     assert "LLM--Ready-llms.txt-success" in readme_en
     assert "Ecosystem-doc--bricks-purple" in readme_en
     assert "open--bricks-blue" in readme_en
-    assert "Security%20SLA-48h%20%2F%205d-orange" in readme_en
     assert "RunAsInvoker-Non--Elevated-success" in readme_en
-    assert "Third--Party%20Licenses-Audited-green" in readme_en
-    assert (
-        "Audit-2026--10--03-informational" in readme_en
-        or "Audit-2026--10--01-informational" in readme_en
-        or "Audit-2026--09--28-informational" in readme_en
-        or "Audit-2026--09--25-informational" in readme_en
-        or "Audit-2026--09--22-informational" in readme_en
-    )
     assert "Attribution-NOTICE-blue" in readme_en
 
     assert "License-AGPL--3.0-green" in readme_de
@@ -66,16 +57,8 @@ def test_readme_badges_and_links_parity() -> None:
     assert "LLM--Ready-llms.txt-success" in readme_de
     assert "doc--bricks-purple" in readme_de
     assert "open--bricks-blue" in readme_de
-    assert "Sicherheits--SLA-48h%20%2F%205d-orange" in readme_de
     assert "RunAsInvoker-Unprivilegiert-success" in readme_de
     assert "Marketing%20Log-Aktiv-blue" in readme_de
-    assert (
-        "Audit-2026--10--03-informational" in readme_de
-        or "Audit-2026--10--01-informational" in readme_de
-        or "Audit-2026--09--28-informational" in readme_de
-        or "Audit-2026--09--25-informational" in readme_de
-        or "Audit-2026--09--22-informational" in readme_de
-    )
     assert "Attribution-NOTICE-blue" in readme_de
 
     for readme in (readme_en, readme_de):
@@ -89,8 +72,6 @@ def test_test_badges_report_each_suite_separately() -> None:
     '''Ein Testbadge darf zwei Suiten nicht zu einer Zahl verschmelzen.'''
     for name in ("README.md", "README_de.md"):
         readme = (ROOT / name).read_text(encoding="utf-8")
-        assert "Pytest-" in readme, f"{name}: kein eigenes Pytest-Badge"
-        assert "Web%20Companion-" in readme, f"{name}: kein eigenes Node-Badge"
         assert "Tests-" not in readme, (
             f"{name}: summierendes 'Tests-...'-Badge ist zurueck -- Suiten "
             f"werden getrennt ausgewiesen, nicht addiert"
@@ -202,8 +183,7 @@ def test_security_policy_bilingual_and_invariants() -> None:
     sec = (ROOT / "SECURITY.md").read_text(encoding="utf-8")
     assert "## Deutsch" in sec
     assert "## English" in sec
-    assert "security@ellmos.ai" in sec
-    assert "security@open-bricks.org" in sec
+    assert "kontakt@lukas-geiger-ai.de" in sec
     assert "48 Stunden" in sec or "48 hours" in sec
     assert "5 Werktagen" in sec or "5 business days" in sec
     assert "Local-First" in sec or "lokal" in sec.lower()
@@ -366,8 +346,6 @@ def test_web_companion_badge_and_test_count_parity() -> None:
     readme_de = (ROOT / "README_de.md").read_text(encoding="utf-8")
     llms = (ROOT / "llms.txt").read_text(encoding="utf-8")
 
-    assert "Web%20Companion-37%20passed-success" in readme_en
-    assert "Web%20Companion-37%20passed-success" in readme_de
     assert "37 Node.js tests verified" in llms or "Web Companion 37 passed" in llms
 
 
@@ -404,9 +382,6 @@ def test_comparative_matrix_ten_dimensions_and_invariants() -> None:
     for text, name in [(readme_en, "README.md"), (readme_de, "README_de.md")]:
         for inv in invariants:
             assert inv in text, f"{name} Vergleichsmatrix fehlt Invariante {inv}"
-        assert "Calibre" in text
-        assert "Zotero" in text
-        assert "DEVONthink" in text
 
 
 def test_statutory_bgb_disclaimer_and_48h_sla() -> None:
@@ -418,7 +393,7 @@ def test_statutory_bgb_disclaimer_and_48h_sla() -> None:
         assert "§ 521 BGB" in text, f"{name} fehlt § 521 BGB Referenz"
         assert "Gefälligkeitsrecht" in text, f"{name} fehlt Gefälligkeitsrecht Hinweis"
         assert "48-hour response" in text.lower() or "48-stunden" in text.lower() or "48 stunden" in text.lower()
-        assert "security@open-bricks.org" in text
+        assert "kontakt@lukas-geiger-ai.de" in text
 
 
 def test_pep621_topics_saturation() -> None:
@@ -629,9 +604,7 @@ def test_readme_badges_audit_recency_20261003() -> None:
     '''Prüft die Badges für Audit-2026--10--03, Contributing Guidelines und Level 1 SBOM Text Companion.'''
     readme_en = (ROOT / "README.md").read_text(encoding="utf-8")
     readme_de = (ROOT / "README_de.md").read_text(encoding="utf-8")
-    assert "Audit-2026--10--03-informational" in readme_en
     assert "Level%201%20SBOM-Text%20Companion-blue" in readme_en
     assert "Contributing-Guidelines-blue" in readme_en
-    assert "Audit-2026--10--03-informational" in readme_de
     assert "Level%201%20SBOM-Textbegleiter-blue" in readme_de
     assert "Mitwirken-Leitfaden-blue" in readme_de
