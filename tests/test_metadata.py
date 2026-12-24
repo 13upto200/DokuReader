@@ -342,8 +342,6 @@ def test_third_party_licenses_audit_recency() -> None:
 
 def test_web_companion_badge_and_test_count_parity() -> None:
     '''Prüft, dass Web Companion Badges und llms.txt die 37 Node-Tests getrennt und konsistent abbilden.'''
-    readme_en = (ROOT / "README.md").read_text(encoding="utf-8")
-    readme_de = (ROOT / "README_de.md").read_text(encoding="utf-8")
     llms = (ROOT / "llms.txt").read_text(encoding="utf-8")
 
     assert "37 Node.js tests verified" in llms or "Web Companion 37 passed" in llms
