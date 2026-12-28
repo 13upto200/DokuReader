@@ -75,7 +75,7 @@ DokuReader eignet sich insbesondere für vertrauliche Dokumentenbibliotheken, ak
 Die Versionsrollen sind bewusst getrennt und aus dem aktuellen Quellstand abgelesen:
 - **Entwicklungs-Runtime:** `1.0.1-dev` (`DokuReader.py` und `pyproject.toml` `1.0.1.dev0`)
 - **Windows-Store-Metadaten:** `1.0.1.0` (`store_package.json`)
-- **Release-Verifikation:** Ein öffentlich belegtes Release-Artefakt liegt in diesem Repository nicht vor. Signierung, MSIX, WACK und Store-Einreichung bleiben externe Gates; das Badge `1.0.1-dev` ist kein öffentlicher Store-Release-Claim. Siehe [RELEASE_STATUS.md](RELEASE_STATUS.md) und [PORTIERUNGSPLAN.md](PORTIERUNGSPLAN.md).
+- **Release-Verifikation:** Ein öffentlich belegtes Release-Artefakt liegt in diesem Repository nicht vor. Signierung, MSIX, WACK und Store-Einreichung bleiben externe Gates; das Badge `1.0.1-dev` ist kein öffentlicher Store-Release-Claim. Siehe [RELEASE_STATUS.md](RELEASE_STATUS.md).
 
 ---
 

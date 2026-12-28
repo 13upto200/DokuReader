@@ -18,7 +18,7 @@ Release behauptet.
 | Bereich | Anforderung / Prüfmethode | Status | Beleg |
 |---|---|---|---|
 | Versionsrollen | Runtime `1.0.1-dev`, PEP-440 `1.0.1.dev0`, Paket `1.0.1.0` getrennt ausweisen | ERFÜLLT | `DokuReader.py`, `pyproject.toml`, `store_package.json`, `RELEASE_STATUS.md` |
-| Releaseflächen | Kein unbewiesenes `v1.0.0`-Release; offene MSIX/WACK/Store-Gates sichtbar | ERFÜLLT | README-Badges, `STORE_LISTING.md`, `RELEASE_STATUS.md`, `PORTIERUNGSPLAN.md` |
+| Releaseflächen | Kein unbewiesenes `v1.0.0`-Release; offene MSIX/WACK/Store-Gates sichtbar | ERFÜLLT | README-Badges, `STORE_LISTING.md`, `RELEASE_STATUS.md` |
 | A11y-Semantik | Namen, Rollen, Beschreibungen, Fokusstatus über einen testbaren Vertrag registrieren | ERFÜLLT | `apply_accessibility_metadata`, Registry, `tests/test_accessibility_contract.py` |
 | Tastatur | Enter/KP-Enter öffnet Dokument; Shift+F10/Menu öffnet Aktionen | ERFÜLLT | `DokuReader.py`, statischer Contract-Test, bestehende GUI-Regression |
 | Zustände | Leer-, Filterleer-, Drag-and-drop- und Vorschauzustände erklären den nächsten Schritt | ERFÜLLT | `_reload_docs`, `on_drop`, `clear_preview`, `show_preview` |
