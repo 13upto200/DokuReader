@@ -65,7 +65,7 @@ For local agent job files and process startup/status, see [FolderHome](https://g
 - Windows build launcher: `build_exe.bat`
 - Export schema docs: `EXPORTFORMAT.md`
 - Store docs: `STORE_LISTING.md`, `PRIVACY_POLICY.md`, `SUPPORT.md`, `store_package.json`
-- Version/release readback: `RELEASE_STATUS.md`, `PORTIERUNGSPLAN.md`
+- Version/release readback: `RELEASE_STATUS.md`
 - Store readiness gate: `python _WARTUNG/check_store_readiness.py --allow-blockers`
 - WACK runner and parser: `python _WARTUNG/run_windows_wack.py --dry-run`
 
