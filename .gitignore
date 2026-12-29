@@ -148,3 +148,6 @@ uv.lock
 *-MacBook*
 *.orig
 *.rej
+
+# Local mirror pointer (names a path on one machine)
+REPO.pointer.json
