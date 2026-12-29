@@ -12,7 +12,7 @@ Baseline-Remote-Readback vor diesem Slice: `master`
 | Python-Projektmetadaten | `pyproject.toml` | `1.0.1.dev0` | PEP-440-Abbildung der Entwicklung |
 | Windows-Store-Paket | `store_package.json` & `releases/windowsstore/AppxManifest.xml` | `1.0.1.0` | vorbereitete Tier-2-Paketmetadaten (6 Sprachen), keine Einreichung |
 | Store-Packager-Einstellungen | `releases/windowsstore/store_settings.json` | `1.0.1.0` | portable relative Pfade ohne PFX-Geheimnisse |
-| Web/PWA-Companion | `web_companion/` (`sw.js` `dokureader-companion-v10`) | `dokureader-library-v1` | installierbare Offline-PWA mit lokaler `localStorage`-Persistenz & 6 Sprachen (`DE/EN/ES/ZH/JA/RU`) |
+| Web/PWA-Companion | `web_companion/` (`sw.js` `dokureader-companion-v11`) | `dokureader-library-v1` | installierbare Offline-PWA mit lokaler `localStorage`-Persistenz & 6 Sprachen (`DE/EN/ES/ZH/JA/RU`) |
 | Öffentliches Release | Git-Tags und GitHub-Releases | keines belegt | keine Veröffentlichung behaupten |
 
 Die Entwicklungs-, Python- und Paketrollen sind damit bewusst getrennt, aber
